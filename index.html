@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Royal Birthday Letter</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #24180f;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      min-height: 100dvh;
+      margin: 0;
+      padding: 20px;
+      font-family: Georgia, serif;
+    }
+
+    .letter {
+      width: min(550px, 100%);
+      background: #e8d5a5;
+      color: #49351f;
+      padding: 40px;
+      border: 8px double #96713e;
+      box-shadow: 0 0 25px #000;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: clamp(24px, 8vw, 30px);
+      color: #70451f;
+    }
+
+    h2 {
+      font-size: clamp(18px, 6vw, 22px);
+      font-style: italic;
+    }
+
+    p {
+      font-size: clamp(15px, 4.5vw, 17px);
+      line-height: 1.8;
+      text-align: justify;
+    }
+
+    .ornament {
+      font-size: clamp(22px, 7vw, 28px);
+      margin: 15px 0;
+    }
+
+    .signature {
+      text-align: right;
+      font-style: italic;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 480px) {
+      body {
+        align-items: flex-start;
+        padding: 12px;
+      }
+
+      .letter {
+        padding: 24px 18px;
+        border-width: 5px;
+      }
+
+      p {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="letter">
+    <div class="ornament">⚜ ❦ ⚜</div>
+
+    <h1>A Royal Proclamation</h1>
+    <h2>To Lord John Rafael Aliven</h2>
+
+    <div class="ornament">✦ ✧ ✦</div>
+
+    <p>Hark! Let it be known throughout the kingdom that this day marks the birth of a noble soul!</p>
+
+    <p>May fortune favor thy endeavors, may wisdom guide thy decisions, and may courage accompany thee through every trial.</p>
+
+    <p>May thy dreams know no bounds, thy happiness be everlasting, and thy years be filled with countless blessings.</p>
+
+    <p>Rejoice, good sir, for today is thine day! May thy adventures be grand and thy victories be many.</p>
+
+    <h2>Happy Birthday, M'Lord!</h2>
+
+    <div class="ornament">⚜ ❦ ⚜</div>
+
+    <div class="signature">
+      Thy humble well-wisher,<br>
+      A Friend of the Realm
+    </div>
+  </main>
+</body>
+</html>
