@@ -52,10 +52,25 @@
       margin: 15px 0;
     }
 
+    .letter-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .portrait {
+      display: block;
+      width: min(145px, 42%);
+      height: auto;
+      border: 4px double #96713e;
+      box-shadow: 0 2px 8px #49351f66;
+    }
+
     .signature {
       text-align: right;
       font-style: italic;
-      margin-top: 30px;
     }
 
     @media (max-width: 480px) {
@@ -67,6 +82,14 @@
       .letter {
         padding: 24px 18px;
         border-width: 5px;
+      }
+
+      .portrait {
+        width: min(125px, 40%);
+      }
+
+      .signature {
+        font-size: 14px;
       }
 
       p {
@@ -96,9 +119,12 @@
 
     <div class="ornament">⚜ ❦ ⚜</div>
 
-    <div class="signature">
-      Thy humble well-wisher,<br>
-      A Friend of the Realm
+    <div class="letter-footer">
+      <img class="portrait" src="birthday-photo.png" alt="Birthday portrait">
+      <div class="signature">
+        Thy humble well-wisher,<br>
+        A Friend of the Realm
+      </div>
     </div>
   </main>
 </body>
